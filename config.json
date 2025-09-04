@@ -1,0 +1,41 @@
+{
+  "PIXABAY_API_KEY": "52108163-71e942a2ceafb8e9e57593079",
+  "PEXELS_API_KEY": "bPo0dvXtty1MrxjhnOIY3F9Cm1uXV2CyHWR8QPbakXVYPIcr7Qr5Ngw6",
+  "PROXY": "socks5://J6yj7S:0qu4zh@38.152.69.92:8000",
+  "TIKTOK_RESEARCH_API_BEARER": "optional-if-approved",
+  "TARGET_COUNT": 150,
+  "CANVAS": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": 12.0
+  },
+  "BROLL_QUERY": [
+    "city night",
+    "cinematic bokeh",
+    "street closeup",
+    "people walking",
+    "road",
+    "lights",
+    "sky",
+    "clouds",
+    "sports"
+  ],
+  "DOWNLOAD_STOCK": true,
+  "USE_SOURCE": "auto",
+  "TEXT_STYLE": {
+    "font_main": "Arial",
+    "font_alt": "Arial",
+    "hook_size": 72
+  },
+  "TEXT": {
+    "font": "Arial",
+    "fontsize": 70,
+    "color": "white"
+  },
+  "BRANDING": {
+    "track_caption": "Akira - Признание",
+    "track_caption_size": 36,
+    "track_caption_bottom_margin": 40
+  }
+}
